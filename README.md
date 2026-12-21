@@ -50,6 +50,7 @@ Happy coding!
 31. [Slack](https://slack.com/) — AI-powered team communication and collaboration platform.
 32. [Monday.com](https://monday.com/) — AI-powered project management tool for teams to manage tasks and workflows.
 33. [Notion](https://www.notion.so/) — AI-powered all-in-one workspace for teams to write, plan, and collaborate.
+34. [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Research Work:
 34. [Semantic Scholar](https://www.semanticscholar.org/) — AI-powered academic search engine for finding scholarly research papers.
